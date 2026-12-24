@@ -13,6 +13,7 @@ wp-content/plugins/saxon-seo-basics/    SEO basics plugin (meta, social tags, sc
 wp-content/plugins/saxon-social-login/ Sign in with Google or Microsoft on the login screen
 wp-content/mu-plugins/saxon-smtp.php    Sends all WordPress email through Google Workspace
 wp-content/mu-plugins/saxon-emails.php  Saxon Enterprises branded account emails
+wp-content/mu-plugins/saxon-admin-only.php  Only administrators can sign in; registration is off
 wp-content/mu-plugins/saxon-main-site.php  Ties this site to saxonenterprises.net (schema, canonicals, banner)
 content/home.html                       Block content of the home page (portfolio, services, process)
 content/pricing.html                    Block content of the Pricing page (sample packages)
